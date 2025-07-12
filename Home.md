@@ -34,10 +34,10 @@ Make sure you have the following installed on your system:
 ✅ Internet (Bootstrap is loaded via CDN)
 
 # 👨‍💻 Tech Stack
-Backend: Python (Flask)
-Frontend: HTML5, CSS3, Bootstrap
-Templating Engine: Jinja2
-Other: File upload handling, dynamic rendering
+* Backend: Python (Flask)
+* Frontend: HTML5, CSS3, Bootstrap
+* Templating Engine: Jinja2
+* Other: File upload handling, dynamic rendering
 
 # 🌐 Demo
 📸 Coming Soon!
