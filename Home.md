@@ -1,4 +1,4 @@
-**# 🧩 Portfolio Maker Website**
+# ** 🧩 Portfolio Maker Website**
 A dynamic, user-friendly web application built with Flask, enabling anyone to create stunning, mobile-responsive personal portfolio websites in just a few clicks.
 Simply select a design, fill in your details, and launch your portfolio — no coding needed!
 
@@ -21,7 +21,7 @@ Simply select a design, fill in your details, and launch your portfolio — no c
 ✅ Responsive Design
 📱 All portfolios are mobile-friendly and look great on all screen sizes.
 
-# # **🚀 Getting Started**
+#  **🚀 Getting Started**
 🔧 Prerequisites
 Make sure you have the following installed on your system:
 
